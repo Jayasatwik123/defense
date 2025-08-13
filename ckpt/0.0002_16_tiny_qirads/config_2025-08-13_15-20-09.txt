@@ -1,0 +1,22 @@
+rgb_list: ucf_x3d_train.txt
+test_rgb_list: ucf_x3d_test.txt
+comment: tiny
+dropout_rate: 0.4
+attn_dropout_rate: 0.1
+lr: 0.0002
+batch_size: 16
+model_name: model
+model_arch: fast
+pretrained_ckpt: None
+max_epoch: 30
+warmup: 1
+use_qirads: True
+qirads_all_defenses: True
+riemannian_manifold_dim: 64
+topological_max_dim: 2
+quantum_temporal_length: 16
+causal_spatial_regions: 100
+info_feature_scales: [32, 64, 128, 192]
+geometric_complexity_schedule: [0.0, 0.1, 0.3, 0.5, 0.7, 0.8, 0.9, 1.0]
+adversarial_threshold: 0.5
+defense_coordination: True
